@@ -1,28 +1,61 @@
 const CASE_STUDIES = {
-  bhamla: {
-    category: "NGO & Event Campaigns",
-    title: "Bhamla Foundation — Republic Day Event Poster",
-    image: "assets/bhamla-republic-day.jpg",
+  envelope: {
+    category: "Events & Packaging",
+    title: "50th Anniversary — Luxury Die-Cut Envelope",
+    image: "assets/envelope V1.png",
     summary:
-      "Designed the official Republic Day (26 Jan 2026) flag-hoisting invitation poster for Bhamla Foundation in Bandra (W), Mumbai, combining dignitary photo compositing, tricolour Gateway of India illustration, and clean print typography.",
-    role: "Graphic Designer",
-    tools: "CorelDRAW, Adobe Photoshop",
-    specs: "CMYK Print Poster & Social Media Format",
-    deliverables: "Event Invitation Poster, Dignitary Composite, Print-Ready PDF"
+      "Designed a bespoke emerald-green and gold-foil die-cut invitation envelope celebrating 50 remarkable years, complete with custom botanical line-art, '50' monogram, and exact fold/cut die-lines.",
+    role: "Print & Packaging Designer",
+    tools: "CorelDRAW, Adobe Illustrator",
+    specs: "CMYK + Gold Foil Spot Layer, Custom Die-Line & Crease Marks",
+    deliverables: "Die-Cut Envelope Master, Monogram, Print-Ready PDF"
   },
-  supermobile: {
-    category: "Branding & Print",
-    title: "Super Mobile Solution — Brand Identity & Visiting Card",
-    image: "assets/super-mobile-card.jpg",
+  superstays: {
+    category: "Logo & Brand Identity",
+    title: "Superstays — Hospitality Brand Identity",
+    image: "assets/LOGO WITH BACKGROUND.png",
     summary:
-      "Created a complete brand identity and double-sided visiting card for Super Mobile Solution, featuring a custom geometric 'S' monogram, dark-gold circuit board background, and scannable Instagram QR code.",
-    role: "Brand & Print Designer",
-    tools: "CorelDRAW, Adobe Photoshop",
-    specs: "CMYK, 300 DPI, 3mm Bleed, Front & Back Print Layout",
-    deliverables: "Custom Monogram Logo, Visiting Card, Standing Poster"
+      "Created a sleek, luxury hospitality brand identity for 'Superstays — Your Home Away From Home', pairing a minimalist gold-gradient bedroom icon with bold geometric typography.",
+    role: "Brand & Logo Designer",
+    tools: "CorelDRAW, Adobe Illustrator, Photoshop",
+    specs: "Scalable Vector Master, Gold Gradient & Dark-Mode Lockup",
+    deliverables: "Primary Logo, Icon Mark, Brand Tagline Lockup"
+  },
+  twister: {
+    category: "Large-Format Print",
+    title: "Spicy Potato Twister — 92×30 cm Food Banner",
+    image: "assets/potato twister 92 x 30 cm copy.jpg",
+    summary:
+      "Produced a 92×30 cm commercial food counter banner featuring high-impact red/yellow typography, distressed splatter textures, and mouth-watering product photography compositing.",
+    role: "Commercial Print Designer",
+    tools: "Adobe Photoshop, CorelDRAW",
+    specs: "92×30 cm CMYK Flex/Vinyl Print, 300 DPI",
+    deliverables: "Counter Facade Banner, Food Composite, Print Master"
+  },
+  thumbnail: {
+    category: "YouTube & Digital",
+    title: "Why Did They Stop? — Documentary Thumbnail",
+    image: "assets/THUMBNAIL.jpg",
+    summary:
+      "Designed a high-CTR YouTube documentary thumbnail showcasing a dramatic 12.2 KM subterranean cross-section, balancing cold Arctic storm tones with glowing geothermal magma.",
+    role: "Visual & Thumbnail Designer",
+    tools: "Adobe Photoshop, GenAI Workflows",
+    specs: "1920×1080 sRGB High-Contrast Web Master",
+    deliverables: "YouTube Thumbnail, Title Hierarchy, Visual Concept"
+  },
+  atomicdark: {
+    category: "Brand & YouTube",
+    title: "Atomic Dark — Channel Identity & Banner",
+    image: "assets/atomic-dark-banner.jpg",
+    summary:
+      "Created the visual identity and channel banner for 'Atomic Dark — The Truth They Buried', featuring a custom neon atom-eye logo, dramatic crime-scene compositing, and glowing metallic typography.",
+    role: "Brand & Digital Designer",
+    tools: "Adobe Photoshop, Premiere Pro",
+    specs: "2560×1440 YouTube Banner Safe-Zone & Transparent Logo Master",
+    deliverables: "Channel Logo, YouTube Banner, Episode Visual System"
   },
   apparel: {
-    category: "Illustration & Apparel",
+    category: "Apparel & Illustration",
     title: "Against The Fear — Streetwear Graphic & Mockup",
     image: "assets/against-the-fear-tee.png",
     summary:
@@ -32,38 +65,16 @@ const CASE_STUDIES = {
     specs: "High-Res Transparent PNG & Vector Separation for Screen Print",
     deliverables: "Character Illustration, Typography, Apparel Mockup"
   },
-  earthing: {
-    category: "Photo Manipulation",
-    title: "#EARTHING — 3D Grass & Floral Typography",
-    image: "assets/earthing-typography.png",
+  bhamlasocial: {
+    category: "NGO & Social Campaign",
+    title: "Bhamla Foundation — 1500 Hijri Social Campaign",
+    image: "assets/social.jpg",
     summary:
-      "Crafted a custom #EARTHING typographic artwork for Bhamla Foundation's environmental awareness campaign, blending realistic grass textures, wildflowers, and dimensional shadows in Adobe Photoshop.",
-    role: "Graphic & Photo Manipulation Artist",
-    tools: "Adobe Photoshop",
-    specs: "High-Resolution Transparent PNG & Print CMYK Master",
-    deliverables: "Campaign Key Visual, Social & Banner Typography"
-  },
-  mudlamp: {
-    category: "YouTube & Video",
-    title: "Mudlamp Stories — Channel Branding & Storytelling",
-    image: "assets/mudlamp-stories.png",
-    summary:
-      "Directed visual branding, storyboards, character sheets, thumbnails, and Premiere Pro / AI-assisted video production for narrative YouTube channels including Mudlamp Stories, Atomic Dark, and Masti Toons Kids.",
-    role: "Visual Designer & Video Editor",
-    tools: "Premiere Pro, Photoshop, ComfyUI / GenAI Workflows",
-    specs: "1080p / 4K MP4 (16:9 & 9:16 Shorts), High-CTR Thumbnails",
-    deliverables: "Channel Branding, Character Visuals, Storyboards, Edited Videos"
-  },
-  adiltea: {
-    category: "FMCG & Menu Design",
-    title: "Adil Tea — Brand & Illustrated Café Menu Assets",
-    image: "assets/adil-tea-menu.png",
-    summary:
-      "Produced consistent illustrated food and chai menu assets (samosa, vada pav, bun maska, dhokla, cutting chai, mithai) for Adil Tea, combining Generative AI illustration with CorelDRAW layout precision.",
-    role: "Brand & Menu Designer",
-    tools: "CorelDRAW, Adobe Photoshop, GenAI Workflows",
-    specs: "High-Res Transparent Cutouts & Print Menu Layout",
-    deliverables: "Menu Illustrations, Product Cutouts, Café Promo Visuals"
+      "Designed a community greeting campaign creative for Bhamla Foundation, blending Arabic calligraphy, 3D metallic gold numerals, architectural masking, and clean portrait integration.",
+    role: "Graphic Designer",
+    tools: "CorelDRAW, Adobe Photoshop",
+    specs: "1:1 Square Social Media Master (RGB)",
+    deliverables: "Social Campaign Post, 3D Gold Type, Portrait Composite"
   }
 };
 
