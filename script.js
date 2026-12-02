@@ -1,63 +1,69 @@
 const CASE_STUDIES = {
   bhamla: {
     category: "NGO & Event Campaigns",
-    title: "Bhamla Foundation — Event & Awareness Campaigns",
+    title: "Bhamla Foundation — Republic Day Event Poster",
+    image: "assets/bhamla-republic-day.jpg",
     summary:
-      "Designed high-visibility public awareness and event creatives for Bhamla Foundation, including Republic Day (26 Jan), World Environment Day (Paryavaran Din), vector logo preparation, and celebrity/dignitary composite posters.",
+      "Designed the official Republic Day (26 Jan 2026) flag-hoisting invitation poster for Bhamla Foundation in Bandra (W), Mumbai, combining dignitary photo compositing, tricolour Gateway of India illustration, and clean print typography.",
     role: "Graphic Designer",
     tools: "CorelDRAW, Adobe Photoshop",
-    specs: "CMYK Print Posters & RGB Social Media Formats",
-    deliverables: "Event Posters, Vector Logo (.CDR), Dignitary Composites"
+    specs: "CMYK Print Poster & Social Media Format",
+    deliverables: "Event Invitation Poster, Dignitary Composite, Print-Ready PDF"
+  },
+  supermobile: {
+    category: "Branding & Print",
+    title: "Super Mobile Solution — Brand Identity & Visiting Card",
+    image: "assets/super-mobile-card.jpg",
+    summary:
+      "Created a complete brand identity and double-sided visiting card for Super Mobile Solution, featuring a custom geometric 'S' monogram, dark-gold circuit board background, and scannable Instagram QR code.",
+    role: "Brand & Print Designer",
+    tools: "CorelDRAW, Adobe Photoshop",
+    specs: "CMYK, 300 DPI, 3mm Bleed, Front & Back Print Layout",
+    deliverables: "Custom Monogram Logo, Visiting Card, Standing Poster"
+  },
+  apparel: {
+    category: "Illustration & Apparel",
+    title: "Against The Fear — Streetwear Graphic & Mockup",
+    image: "assets/against-the-fear-tee.png",
+    summary:
+      "Designed an original high-impact streetwear back-print illustration and distressed brush typography for 'Against The Fear', presented on an oversized black tee mockup.",
+    role: "Illustrator & Apparel Designer",
+    tools: "Adobe Illustrator, CorelDRAW, Photoshop",
+    specs: "High-Res Transparent PNG & Vector Separation for Screen Print",
+    deliverables: "Character Illustration, Typography, Apparel Mockup"
+  },
+  earthing: {
+    category: "Photo Manipulation",
+    title: "#EARTHING — 3D Grass & Floral Typography",
+    image: "assets/earthing-typography.png",
+    summary:
+      "Crafted a custom #EARTHING typographic artwork for Bhamla Foundation's environmental awareness campaign, blending realistic grass textures, wildflowers, and dimensional shadows in Adobe Photoshop.",
+    role: "Graphic & Photo Manipulation Artist",
+    tools: "Adobe Photoshop",
+    specs: "High-Resolution Transparent PNG & Print CMYK Master",
+    deliverables: "Campaign Key Visual, Social & Banner Typography"
+  },
+  mudlamp: {
+    category: "YouTube & Video",
+    title: "Mudlamp Stories — Channel Branding & Storytelling",
+    image: "assets/mudlamp-stories.png",
+    summary:
+      "Directed visual branding, storyboards, character sheets, thumbnails, and Premiere Pro / AI-assisted video production for narrative YouTube channels including Mudlamp Stories, Atomic Dark, and Masti Toons Kids.",
+    role: "Visual Designer & Video Editor",
+    tools: "Premiere Pro, Photoshop, ComfyUI / GenAI Workflows",
+    specs: "1080p / 4K MP4 (16:9 & 9:16 Shorts), High-CTR Thumbnails",
+    deliverables: "Channel Branding, Character Visuals, Storyboards, Edited Videos"
   },
   adiltea: {
-    category: "Branding & Packaging",
-    title: "Adil Tea — FMCG Packaging & Brand Visuals",
+    category: "FMCG & Menu Design",
+    title: "Adil Tea — Brand & Illustrated Café Menu Assets",
+    image: "assets/adil-tea-menu.png",
     summary:
-      "Developed beverage brand visuals and packaging layouts for Adil Tea, combining clean CorelDRAW vector typography with high-resolution product cutouts and AI-assisted studio imagery.",
-    role: "Brand & Packaging Designer",
-    tools: "CorelDRAW, Adobe Photoshop, AI Imagery",
-    specs: "CMYK Print Packaging, 300 DPI Layered Masters",
-    deliverables: "Packaging Layout, Product Cutouts, Promo Graphics"
-  },
-  commercial: {
-    category: "Branding & Print",
-    title: "Commercial Stationery, Invoices & Retail Branding",
-    summary:
-      "Delivered commercial print and identity collaterals for multiple businesses including Decen Furnishing Mattresses, Tasbiya Attar, Lemongrass, Super Mobile Solution, Zam Zam Enterprises, and bespoke wedding cards.",
-    role: "Graphic Designer",
-    tools: "CorelDRAW, Adobe Illustrator, Photoshop",
-    specs: "CMYK, 300 DPI, 3mm Bleed, Print-Ready PDF",
-    deliverables: "Invoices, Visiting Cards, Logos, Wedding Invitations"
-  },
-  retouching: {
-    category: "Photo & Retouching",
-    title: "Event & Product Photo Retouching & Composites",
-    summary:
-      "Executed clean background extraction, tonal colour grading, lighting balance, and multi-subject poster compositing in Adobe Photoshop for print and digital campaigns.",
-    role: "Graphic & Photo Editor",
-    tools: "Adobe Photoshop",
-    specs: "16-bit PSD Master, Print CMYK & Web sRGB",
-    deliverables: "Retouched Portraits, Cutout Assets, Campaign Key Visuals"
-  },
-  youtube: {
-    category: "YouTube & Video",
-    title: "YouTube Channel Branding, Storyboards & Video Production",
-    summary:
-      "Directed visual branding, storyboards, thumbnails, and video editing across multiple narrative & kids channels including Mudlamp Stories, Atomic Dark / The Ajeeb File, Compound Daily, and Masti Toons Kids.",
-    role: "Visual Designer & Video Editor",
-    tools: "Premiere Pro, Photoshop, AI Video/Image Workflows",
-    specs: "1080p / 4K MP4 (16:9 & 9:16 Shorts), High-CTR Thumbnails",
-    deliverables: "Channel Branding, Thumbnails, Storyboards, Edited Episodes"
-  },
-  presentations: {
-    category: "Corporate Communication",
-    title: "Executive Pitch Decks & Business Documentation",
-    summary:
-      "Combined visual design with executive coordination at Associated Contek Mumbai Pvt. Ltd. to build structured PowerPoint presentations, Excel-backed reports, and clean corporate Word templates.",
-    role: "Graphic Designer & Office Executive",
-    tools: "MS PowerPoint, MS Excel, MS Word, CorelDRAW",
-    specs: "16:9 Widescreen Deck & A4 Print PDF",
-    deliverables: "Executive Pitch Decks, Branded Reports, Excel Trackers"
+      "Produced consistent illustrated food and chai menu assets (samosa, vada pav, bun maska, dhokla, cutting chai, mithai) for Adil Tea, combining Generative AI illustration with CorelDRAW layout precision.",
+    role: "Brand & Menu Designer",
+    tools: "CorelDRAW, Adobe Photoshop, GenAI Workflows",
+    specs: "High-Res Transparent Cutouts & Print Menu Layout",
+    deliverables: "Menu Illustrations, Product Cutouts, Café Promo Visuals"
   }
 };
 
@@ -87,6 +93,9 @@ workCards.forEach((card) => {
     const data = CASE_STUDIES[card.dataset.id];
     if (!data) return;
 
+    const modalImg = document.getElementById("modalImg");
+    modalImg.src = data.image;
+    modalImg.alt = data.title;
     document.getElementById("modalCat").textContent = data.category;
     document.getElementById("modalTitle").textContent = data.title;
     document.getElementById("modalSummary").textContent = data.summary;
